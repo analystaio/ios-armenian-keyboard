@@ -79,6 +79,7 @@ struct ContentView: View {
         withAnimation(.easeOut(duration: 0.2)) {
             added = KeyboardPresence.addedDialects
         }
+        ReviewPrompt.noteReadyVisit(isSetUp: isSetUp, onboardingDone: hasCompletedOnboarding)
     }
 
     private var isSetUp: Bool { !added.isEmpty }
