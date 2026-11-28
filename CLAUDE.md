@@ -96,9 +96,10 @@ Collected from Armenian YouTube interview/podcast channels. ~1.13M words, 188K s
 - Download XML dump from `dumps.wikimedia.org/hywiki/`
 - Formal register but large volume (~40–60MB)
 
-**Full OpenSubtitles Armenian corpus**:
-- Only 24 files downloaded so far — thousands more available
-- `opus.nlpl.eu` has the full Armenian OpenSubtitles corpus
+**OpenSubtitles Armenian corpus** (checked 2026-10-26, low priority):
+- The whole corpus on `opus.nlpl.eu` (v2024 mono) is only 24 files / 17.8K lines / ~95K words — there are no more to fetch
+- Eastern Armenian, reformed orthography (no Western markers) — no use for Western mode
+- Conversational but translated film subtitles: some awkward/machine-like lines, stray English, unclear rights
 
 **More YouTube channels**: ~700–1000 unique sentences per 1hr video, ~5K–8K words
 
